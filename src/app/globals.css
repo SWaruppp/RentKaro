@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+    scroll-behavior: smooth;
+}
+.btn {
+    @apply bg-gradient-to-right transition-all duration-500;
+    background-size: 200% auto;
+  }
+  
+  .btn:hover {
+    background-position: right center;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
