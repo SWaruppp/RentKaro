@@ -125,6 +125,6 @@ Distributed under the MIT License.
 
 ## Contact
 
-Aditya Singh - [workwithracian@gmail.com](mailto:workwithracian@gmail.com)
+Swarup Kar- [swarupk305@gmail.com](mailto:swarupk305@gmail.com)
 
 Thank you for visiting the RentKaro repository! We hope you enjoy using RentKaro as much as we enjoyed building it. If you have any questions or suggestions, feel free to reach out. Happy renting, buying, and selling!
